@@ -6,6 +6,18 @@
     <description>Updates for the AtemStatus Mac app</description>
     <language>en</language>
     <item>
+      <title>2.1</title>
+      <pubDate>Fri, 25 Dec 2026 21:22:28 +0100</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Shows how long the free pilot still runs, and takes a licence key for afterwards. Recbutler never stops watching your switcher over a licence.]]></description>
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v2.1/AtemStatus-2.1.zip"
+                 length="1593236"
+                 type="application/octet-stream"
+                 sparkle:edSignature="pQOwBWNwHNPhiPq0Q2l8DW9Zaxdpw/R7rKztaFnF61cjhGsiHS2gxpy9lOgGkVjQekSSY3oO4hIIDUFMiqjfAQ=="/>
+    </item>
+    <item>
       <title>2.0</title>
       <pubDate>Fri, 25 Dec 2026 20:28:32 +0100</pubDate>
       <sparkle:version>38</sparkle:version>
