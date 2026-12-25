@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>AtemStatus</title>
-    <link>https://raw.githubusercontent.com/steijehillewaert/AtemStatus-releases/main/appcast.xml</link>
+    <link>https://raw.githubusercontent.com/steijehillewaert/Recbutler-releases/main/appcast.xml</link>
     <description>Updates for the AtemStatus Mac app</description>
     <language>en</language>
     <item>
@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Now called Recbutler: same app, new name. Recbutler is in a three-month pilot; use Pilot: Suggest a Feature… in the menu to tell us what is missing.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v2.0/AtemStatus-2.0.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v2.0/AtemStatus-2.0.zip"
                  length="1586034"
                  type="application/octet-stream"
                  sparkle:edSignature="WQWYHsogMCWFg80anbIDGNgBZLigGI4ZNQMn2S3tu1BimxoS1SjXJOdrU/jyEUzHf7ncVVXTWlKBDKubQqb/AQ=="/>
@@ -24,7 +24,7 @@
       <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Security update: the built-in updater (Sparkle) moves to 2.11.0-beta.2, which fixes GHSA-rw5q-p75w-q253. The web dashboard now hides the Web Presenter card and the Go Live / Stop Stream row when they are turned off.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.9/AtemStatus-1.9.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.9/AtemStatus-1.9.zip"
                  length="1647239"
                  type="application/octet-stream"
                  sparkle:edSignature="c41qRT5+C/Zg1+fFEOvVaATRue+tX91iu1Nh3v2k9/Pp3I05kvfPZ8BvxSctYwStDNRa/LmgwEVwd1hnq/L+Cw=="/>
@@ -36,7 +36,7 @@
       <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Shows a Blackmagic Web Presenter's stream: state, running time, bitrate, cache, video format and destination, over the network or straight over USB (no Blackmagic software needed). Keeps the stream's health (drops, time off air, average and lowest bitrate, a 90-second graph) and notifies you when the stream drops, recovers or stops. Turn it on in Settings → Web Presenter.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.8/AtemStatus-1.8.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.8/AtemStatus-1.8.zip"
                  length="1657329"
                  type="application/octet-stream"
                  sparkle:edSignature="Z7CPdMqQ1uwnnCj4jebCIup6akBDsdnoO22PdmLERxZTY1m70ff/TM/ry9fV9ftSPEd9QGcMxmLrlnBfU6MTDQ=="/>
@@ -48,7 +48,7 @@
       <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Fixes the app filling up the switcher's five control connections. A socket teardown could feed itself and start a fresh session every second, and the browse scan probed switchers that had already answered.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.7/AtemStatus-1.7.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.7/AtemStatus-1.7.zip"
                  length="1610281"
                  type="application/octet-stream"
                  sparkle:edSignature="aTde5oCNFDDy/q6EQMXiQ+5FvyHs/JaVXSKKBbKGEkGJpdYGiQ5Ir9TiwisEpN6pDUgtvLCmeb3X4WLb+QsyDw=="/>
@@ -60,7 +60,7 @@
       <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Find the switcher and OBS on the network instead of typing their addresses. Both address fields in Settings now have a magnifier that lists the ATEMs and OBS instances it finds, with product names and versions — double-click one to fill the field.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.6/AtemStatus-1.6.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.6/AtemStatus-1.6.zip"
                  length="1609897"
                  type="application/octet-stream"
                  sparkle:edSignature="1AZXek3opYILPgqreNCMRev8C6HzYBQ0LFGJRlUQeIkBaFNJp6N8jXSJPt783cTnemDBVYeBXyykot8Q14nvDw=="/>
@@ -72,7 +72,7 @@
       <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[The app now reads the switcher's handshake verdict: when an ATEM is refusing controllers because all five of its control connections are taken, it says so plainly instead of flickering between connected and offline, and it backs off to one attempt every five seconds. Also fixes a healthy recording disk being labelled full.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.5/AtemStatus-1.5.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.5/AtemStatus-1.5.zip"
                  length="1574716"
                  type="application/octet-stream"
                  sparkle:edSignature="DWhZt24JzAOfgnBcNcxnN6Haw8PleSLgjlGpm6fFNgeZo+pt0WvInD39/4SSfKxJwp3LbsGc2RKS0RcR3pKHDg=="/>
@@ -84,7 +84,7 @@
       <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Fixes the web server refusing to come back after a port change or ticking the LAN box — it retries a busy port instead of failing for good, and reports it in plain words. The Live Activity on iPhone now shows the stream next to the recording.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.4/AtemStatus-1.4.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.4/AtemStatus-1.4.zip"
                  length="1573031"
                  type="application/octet-stream"
                  sparkle:edSignature="WFbw0spVaIpDLbLFLLUNwaZohlh3KgMPaIA5xQ6NpVP8rfOXB43LkGmTv/qMuJ5tFiYovP0IbFUL2hMByZM0Cw=="/>
@@ -96,7 +96,7 @@
       <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Reads OBS over obs-websocket: stream state, bitrate, network congestion, and dropped frames (network drops in the last minute as well as the running total, plus encoding and rendering lag). Settings now shows a live connection indicator for the switcher, the web server and OBS.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.3/AtemStatus-1.3.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.3/AtemStatus-1.3.zip"
                  length="1571616"
                  type="application/octet-stream"
                  sparkle:edSignature="it03+D7TTzPwI4RvIpzodmGW2vtXMLxKbBkCOPzYbZc6UqXvuUZ03YJYmHr6s/5UgAx5wWQZakJlOXf6cESYBg=="/>
@@ -108,7 +108,7 @@
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Fixes the update window opening behind other apps.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.2/AtemStatus-1.2.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.2/AtemStatus-1.2.zip"
                  length="1532277"
                  type="application/octet-stream"
                  sparkle:edSignature="IbB8kj0mB9U7lVa8lb+fJjOBiTRgUUGn7G5x4a6ZPGSxyM8s2NqshbCNQCTAysZMJXu8Sp99CW7UsKy77+dMDQ=="/>
@@ -120,7 +120,7 @@
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Over-the-air updates, notarized builds, and an iPhone companion app.]]></description>
-      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.1/AtemStatus-1.1.zip"
+      <enclosure url="https://github.com/steijehillewaert/Recbutler-releases/releases/download/v1.1/AtemStatus-1.1.zip"
                  length="1531657"
                  type="application/octet-stream"
                  sparkle:edSignature="+pYD1/W1C1gOvgws//wq+j8Wicgy/3+00GlhU5lalwlSHxxXZ8NI7anKrutXx+rgiMoxxLzhfVa3ys9JzlMjAg=="/>
